@@ -5,7 +5,7 @@
 
 <br>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1200&color=38BDF8&center=true&vCenter=true&width=500&lines=Estudante+de+Sistemas+de+Informação;Suporte+e+Infraestrutura+de+TI;Redes+de+Computadores;Evoluindo+na+prática." />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1200&color=38BDF8&center=true&vCenter=true&width=500&lines=Estudante+de+Sistemas+de+Informa%C3%A7%C3%A3o;Suporte+e+Infraestrutura+de+TI;Redes+de+Computadores;Evoluindo+na+pr%C3%A1tica." />
 
 <br><br>
 
