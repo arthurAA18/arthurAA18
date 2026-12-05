@@ -1,83 +1,80 @@
+<!-- Para trocar o topo: mude "painel" por "mapa" ou "asfalto" nos dois endereços abaixo e apague a linha <sub>. -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arthurAA18/arthurAA18/main/assets/painel-dark.svg">
+  <img src="https://raw.githubusercontent.com/arthurAA18/arthurAA18/main/assets/painel-light.svg" width="100%" alt="Arthur Andrade. Suporte de TI, infraestrutura e redes. Rio de Janeiro.">
+</picture>
 
-<div align="center">
+<sub>No topo: as portas do switch SW-01 do meu laboratório de rede. LED verde indica porta em uso.</sub>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0B1424&height=190&section=header&text=ARTHUR%20ANDRADE&fontSize=42&fontColor=EAF6FF&fontAlignY=42&desc=SUPORTE%20DE%20TI%20%7C%20INFRAESTRUTURA%20%7C%20REDES&descSize=13&descAlignY=68" />
+Sou estudante de Sistemas de Informação, com experiência como aprendiz no setor de TI da Odebrecht Engenharia & Construção. Meu foco é suporte, infraestrutura e redes, e hoje estudo para o CCNA.
+
+[LinkedIn](https://www.linkedin.com/in/arthur-andrade-b1a25b272) &nbsp;/&nbsp; [Projeto de rede](https://github.com/arthurAA18/andrade-tech-solutions)
 
 <br>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1200&color=38BDF8&center=true&vCenter=true&width=500&lines=Estudante+de+Sistemas+de+Informa%C3%A7%C3%A3o;Suporte+e+Infraestrutura+de+TI;Redes+de+Computadores;Evoluindo+na+pr%C3%A1tica." />
+## Projeto em destaque
 
-<br><br>
+### [Andrade Tech Solutions](https://github.com/arthurAA18/andrade-tech-solutions)
 
-<a href="https://www.linkedin.com/in/arthur-andrade-b1a25b272">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
-</a>
-<a href="https://github.com/arthurAA18">
-<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
-</a>
+Laboratório de rede corporativa de uma empresa fictícia, montado no Cisco Packet Tracer 9.0, com setores separados por VLAN, saída para uma Internet simulada e **36 testes documentados, todos com o resultado esperado**.
 
-</div>
+| Tema | O que foi feito |
+|:--|:--|
+| Segmentação | VLANs 10 (TI), 20 (RH), 30 (Financeiro), 40 (Wi-Fi) e 99 (gerenciamento) |
+| Endereçamento | VLSM sobre o bloco 192.168.10.0/24 |
+| Roteamento | Router-on-a-stick, ACLs entre VLANs e NAT/PAT |
+| Redundância | EtherChannel LACP com RSTP entre dois switches |
+| Serviços | DHCP, DNS, HTTP, TFTP, Syslog e NTP |
+| Segurança | SSH v2, port security, BPDU Guard e Wi-Fi com WPA2 |
 
----
+[Documentação técnica em PDF](https://github.com/arthurAA18/andrade-tech-solutions/blob/main/docs/Andrade_Tech_Solutions_Documentacao_Tecnica_v4_0.pdf)
 
-## Sobre mim
+<details>
+<summary>Ver a topologia no Packet Tracer</summary>
+<br>
+<img src="https://raw.githubusercontent.com/arthurAA18/andrade-tech-solutions/main/images/topologia.png" width="100%" alt="Topologia lógica do laboratório Andrade Tech Solutions no Packet Tracer">
+</details>
 
-Sou estudante de **Sistemas de Informação** e profissional em desenvolvimento na área de Tecnologia da Informação.
+<br>
 
-Tenho experiência em ambiente corporativo de TI, com suporte técnico a usuários, manutenção e configuração de computadores, atendimento de demandas, inventário de equipamentos e apoio à infraestrutura tecnológica.
+## Experiência
 
-Atualmente, direciono meus estudos para **Suporte de TI, Infraestrutura e Redes de Computadores**, buscando ampliar meus conhecimentos por meio de cursos e atividades práticas.
+**Aprendiz de Assistente Administrativo – TI**<br>
+Odebrecht Engenharia & Construção, de janeiro de 2025 a setembro de 2026
 
-## Conhecimentos e ferramentas
+- Apoio ao atendimento inicial de usuários e às solicitações técnicas.
+- Apoio na preparação e configuração básica de computadores e periféricos.
+- Auxílio na instalação, atualização e configuração de softwares.
+- Organização e controle de equipamentos, planilhas e solicitações de suporte.
+- Apoio às rotinas de infraestrutura, redes e sistemas internos.
 
-**Infraestrutura e redes**
+<br>
 
-![Cisco](https://img.shields.io/badge/Cisco-049FD9?style=flat-square&logo=cisco&logoColor=white)
-![Packet Tracer](https://img.shields.io/badge/Packet%20Tracer-1675BC?style=flat-square&logo=cisco&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white)
+## Conhecimentos
 
-`IPv4` `VLAN` `DHCP` `DNS` `Hardware` `Suporte técnico`
+| Área | Conteúdo |
+|:--|:--|
+| Suporte | Atendimento inicial, Windows 10/11, hardware, periféricos, instalação e atualização de software |
+| Redes | IPv4, VLSM, VLAN, DHCP, DNS, ACL, NAT/PAT, testes de conectividade |
+| Dados e produtividade | Excel, Word, PowerPoint, Power BI |
+| Ferramentas e código | Cisco Packet Tracer, GitHub, Python (básico), HTML5 |
 
-**Dados e produtividade**
-
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
-
-**Desenvolvimento e ferramentas**
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+<br>
 
 ## Formação
 
-🎓 **Tecnólogo em Sistemas de Informação**
+**Tecnólogo em Sistemas de Informação**<br>
+Centro Universitário São José (UniSãoJosé), conclusão prevista para dezembro de 2028
 
-Centro Universitário São José — UniSãoJosé
+**Cursos da Cisco Networking Academy**
 
-Previsão de conclusão: Dezembro de 2028.
+- Conceitos Básicos de Rede
+- Dispositivos de Rede e Configuração Inicial
+- Fundamentos de Hardware de Computadores
+- Introdução à Cibersegurança
+- Introdução à IoT e à Transformação Digital
+- Introdução à IA Moderna
 
-## Cursos e certificações
+**Fundação Bradesco:** Microsoft Excel Intermediário
 
-- Cisco Networking Academy — Conceitos Básicos de Redes.
-- Cisco Networking Academy — Fundamentos de Hardware de Computadores.
-- Cisco Networking Academy — Introdução à Cibersegurança.
-
----
-
-<div align="center">
-
-### Vamos nos conectar?
-
-<a href="https://www.linkedin.com/in/arthur-andrade-b1a25b272">
-<img src="https://img.shields.io/badge/Meu%20LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-
-<br><br>
-
-<img src="https://komarev.com/ghpvc/?username=arthurAA18&style=flat-square&color=0E7490&label=VISUALIZAÇÕES%20DO%20PERFIL" />
-
-<br><br>
-
-<sub>Aprendizado contínuo. Conhecimento aplicado. Evolução profissional.</sub>
-
-</div>
+**Idiomas:** português (nativo), inglês (intermediário) e espanhol (básico)
